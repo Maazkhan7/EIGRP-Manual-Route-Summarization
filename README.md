@@ -105,7 +105,7 @@ ip summary-address eigrp 1 192.1.64.0 255.255.252.0
                                    ip route 192.1.68.0 255.255.255.0 2.1.1.1
 ```
 
-> 📷 Add your screenshot: `![Topology](images/topology.png)`
+![Topology](images/topology.png)
 
 ---
 
@@ -437,6 +437,18 @@ interface FastEthernet3/0
 | 7 | **EIGRP Manual Route Summarization** ◄── *you are here* |
 
 `EIGRP` · `Route Summarization` · `ip summary-address` · `Null0` · `Subnetting` · `CIDR` · `Routing Table Optimization`
+
+---
+
+## 📸 Screenshots
+
+**Router3 summary null0**
+
+![Router3 summary null0](images/01-router3-summary-null0.png)
+
+**Router1 summary received**
+
+![Router1 summary received](images/02-router1-summary-received.png)
 
 ---
 
